@@ -39,6 +39,10 @@ list_2 = [4, 5, 6, 7, 8]
 
 def find_intersection(list_1, list_2):
     # Write here your code
+    set_1 = set(list_1)
+    set_2 = set(list_2)
+    sol = list(set_1 & set_2)
+    return sol
     pass
 
 

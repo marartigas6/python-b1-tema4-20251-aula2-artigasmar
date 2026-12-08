@@ -44,6 +44,13 @@ Exemple:
 
 
 def count_fruits(fruits_list):
+    fruits_dic = {}
+    for fruit in fruits_list:
+        if fruit in fruits_dic:
+            fruits_dic[fruit] += 1
+        else:
+            fruits_dic[fruit] = 1
+    return fruits_dic
     # Write here your code
     pass
 
